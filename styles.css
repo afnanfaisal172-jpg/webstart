@@ -1,8 +1,13 @@
 body {
-    background-color: lightblue;
+    background-color: rgba(43, 1, 27, 0.795);
 }
 
 h1 {
-    color: white;
+    color: rgb(128, 124, 124);
     text-align: center;
 }
+h1 {
+    color:rgb(241, 239, 239);
+    text-align: center;
+}
+    
